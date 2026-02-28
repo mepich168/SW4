@@ -1,0 +1,80 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+@font-face {
+  font-family: "Pich";
+  src: url("../Fonts/Roboto-Bold.ttf");
+}
+body {
+  display: flex;
+  justify-content: center;
+  height: 100vh;
+  /* background: linear-gradient(to bottom right, #f711f7, #00b3ff); */
+  background: linear-gradient(to bottom right, #f373f3, rgb(181, 64, 134));
+  font-family: "Pich";
+}
+
+.container {
+  width: 600px;
+  height: auto;
+  background-color: white;
+  border: none;
+  border-radius: 15px;
+  margin: auto;
+  padding: 20px 50px;
+  box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px,
+    rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px,
+    rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+
+  h1 {
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    color: rgb(255, 0, 179);
+  }
+}
+.gp {
+  width: 100%;
+  height: auto;
+
+  & input {
+    width: 70%;
+    height: 8%;
+    border-radius: 8px;
+    border: 3px solid rgb(130, 130, 130);
+    padding: 20px;
+    margin-top: 20px;
+    font-weight: bold;
+  }
+
+  & button {
+    width: 90px;
+    padding: 20px;
+    border: none;
+    border-radius: 8px;
+    box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px,
+      rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px,
+      rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+    background: rgb(192, 84, 168);
+    color: white;
+  }
+  button:hover {
+    transform: scale(1.1);
+    transition: 1s;
+  }
+
+  & ul > li {
+    width: 450px;
+    height: auto;
+    list-style-type: none;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 10px;
+    margin-top: 10px;
+
+    border-left: 4px solid #667eea;
+    background: linear-gradient(to bottom left, #ffffff, #c1c1c1);
+  }
+}

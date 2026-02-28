@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BOOKING PAYMENT CURRENCY</title>
+    <!-- Link file CSS -->
+    <link rel="stylesheet" href="../CSS/payment.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <input onclick="actionbutton()" id="btn-Show" type="button" value="Open" />
+    <div class="container" id="container">
+      <form class="form" action="">
+        <h1>Booking Payment Currency</h1>
+        <label for="payment">Payment:</label>
+        <i onclick="ToggleIcon()" id="open" class="fa-solid fa-eye"></i>
+        <input
+          type="text"
+          disabled
+          placeholder="Enter your Payment"
+          id="Payment"
+          required
+        />
+
+        <button type="submit" onclick="getpayment(event)">Generate</button>
+      </form>
+    </div>
+  </body>
+
+  <!-- link file js -->
+
+  <script src="../JS/payment2.js"></script>
+</html>

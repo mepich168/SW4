@@ -1,0 +1,41 @@
+@font-face {
+  font-family: "Pich";
+  src: url("../Fonts/Ubuntu-Medium.ttf");
+}
+@font-face {
+  font-family: "Momo";
+  src: url("../Fonts/MomoTrustDisplay-Regular.ttf");
+}
+
+.fa-eye {
+  position: absolute;
+  font-size: 25px;
+  color: green;
+  margin-left: 710px;
+  cursor: pointer;
+  margin-top: 30px;
+}
+.fa-solid{
+  position: absolute;
+  font-size: 25px;
+  color: green;
+  margin-left: 700px;
+  cursor: pointer;
+  margin-top: 30px;
+}
+label {
+  font-family: "Momo";
+}
+.button {
+  font-family: "Pich";
+  /* font-size: 60px; */
+}
+.text {
+  font-family: "Momo";
+}
+.header {
+  font-family: "Momo";
+}
+.foot {
+  font-family: "Momo";
+}

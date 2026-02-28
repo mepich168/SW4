@@ -1,0 +1,63 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  display: flex;
+  justify-content: center;
+  height: 100vh;
+  background: linear-gradient(to bottom right, #f711f7, #00b3ff);
+}
+@font-face {
+  font-family: "Momo";
+  src: url("../Fonts/MomoTrustDisplay-Regular.ttf");
+}
+@font-face {
+  font-family: "Pich";
+  src: url("../Fonts/Roboto-Bold.ttf");
+}
+.container {
+  width: 500px;
+  height: auto;
+  margin: auto;
+  padding: 40px;
+  background-color: white;
+  border: none;
+  border-radius: 15px;
+  box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px,
+    rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px,
+    rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+  & h2 {
+    font-size: 35px;
+    text-align: center;
+    font-family: "Momo";
+  }
+  #rs {
+    justify-content: center;
+    display: flex;
+    font-family: "Pich";
+    font-size: 100px;
+    font-weight: bold;
+    padding: 100px;
+  }
+  & button {
+    width: 400px;
+    height: 6vh;
+    font-family: "Pich";
+    font-size: 30px;
+    color: white;
+    cursor: grab;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(rgb(243, 16, 247), #b38ab8);
+    margin-left: 13px;
+    box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px,
+      rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px,
+      rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+  }
+  button:hover {
+    transform: scale(1.1);
+    transition: 1s;
+  }
+}

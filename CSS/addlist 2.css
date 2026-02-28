@@ -1,0 +1,199 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+@font-face {
+  font-family: "Pich";
+  src: url("../Fonts/Roboto-Bold.ttf");
+}
+body {
+  display: flex;
+  justify-content: center;
+  height: 100vh;
+  /* background: linear-gradient(to bottom right, #f711f7, #00b3ff); */
+  /* background: linear-gradient(to bottom right, #f373f3, rgb(181, 64, 134)); */
+  font-family: "Pich";
+
+  background: hsla(141, 54%, 86%, 1);
+
+  background: linear-gradient(
+    90deg,
+    hsla(141, 54%, 86%, 1) 0%,
+    hsla(333, 73%, 85%, 1) 50%,
+    hsla(211, 58%, 79%, 1) 100%
+  );
+
+  background: -moz-linear-gradient(
+    90deg,
+    hsla(141, 54%, 86%, 1) 0%,
+    hsla(333, 73%, 85%, 1) 50%,
+    hsla(211, 58%, 79%, 1) 100%
+  );
+
+  background: -webkit-linear-gradient(
+    90deg,
+    hsla(141, 54%, 86%, 1) 0%,
+    hsla(333, 73%, 85%, 1) 50%,
+    hsla(211, 58%, 79%, 1) 100%
+  );
+
+  filter: progid: DXImageTransform.Microsoft.gradient( startColorstr="#CAEFD7", endColorstr="#F5BFD7", GradientType=1 );
+}
+
+.container {
+  width: 800px;
+  height: auto;
+  background-color: white;
+  border: none;
+  border-radius: 15px;
+  margin: auto;
+  padding: 20px 50px;
+  box-shadow:
+    rgba(0, 0, 0, 0.25) 0px 54px 55px,
+    rgba(0, 0, 0, 0.12) 0px -12px 30px,
+    rgba(0, 0, 0, 0.12) 0px 4px 6px,
+    rgba(0, 0, 0, 0.17) 0px 12px 13px,
+    rgba(0, 0, 0, 0.09) 0px -3px 5px;
+
+  h1 {
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    color: #ff6e7f;
+  }
+}
+.gp {
+  width: 100%;
+  height: auto;
+
+  & input {
+    width: 70%;
+    height: 8%;
+    border-radius: 8px;
+    border: 3px solid rgb(130, 130, 130);
+    padding: 20px;
+    margin-top: 20px;
+    font-weight: bold;
+  }
+
+  /* & button {
+    width: 90px;
+    padding: 20px;
+    border: none;
+    border-radius: 8px;
+    box-shadow:
+      rgba(0, 0, 0, 0.25) 0px 54px 55px,
+      rgba(0, 0, 0, 0.12) 0px -12px 30px,
+      rgba(0, 0, 0, 0.12) 0px 4px 6px,
+      rgba(0, 0, 0, 0.17) 0px 12px 13px,
+      rgba(0, 0, 0, 0.09) 0px -3px 5px;
+    background: rgb(192, 84, 168);
+    color: white;
+  }
+*/
+
+  & ul > li {
+    width: 620px;
+    height: auto;
+    list-style-type: none;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 10px;
+    margin-top: 10px;
+    border-left: 4px solid #667eea;
+    background: linear-gradient(to bottom left, #ffffff, #c1c1c1);
+    /* align-items: center;
+    display: flex;
+    justify-content: space-between; */
+  }
+  & #listsubject li:hover {
+    background: rgb(183, 183, 183);
+    transform: translateX(5px);
+  }
+}
+
+button {
+  background-image: linear-gradient(
+    to right,
+    #ff6e7f 0%,
+    #bfe9ff 51%,
+    #ff6e7f 100%
+  );
+}
+button {
+  margin: 10px;
+  padding: 20px 45px;
+  text-align: center;
+  text-transform: uppercase;
+  transition: 0.5s;
+  background-size: 200% auto;
+  color: white;
+  box-shadow: 0 0 20px #eee;
+  border-radius: 10px;
+  /* display: block; */
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  background-position: right center; /* change the direction of the change here */
+  color: #fff;
+  text-decoration: none;
+}
+/* .subject-text {
+} */
+
+.editbtn {
+  padding: 20px 20px;
+  /* margin-left: 350px; */
+}
+.deletebtn {
+  padding: 20px 20px;
+}
+
+/* add new subject */
+#listsubject {
+  padding: 0;
+}
+
+.list-item {
+  display: flex;
+  align-items: center;
+  margin-bottom: 7px;
+  padding: 8px 12px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+}
+
+/* Subject text */
+.subject-text {
+  flex: 1; /* ⭐️ important */
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+/* Buttons */
+.list-item button {
+  margin-left: 6px;
+}
+#listsubject {
+    list-style: none;
+    max-height: 400px;
+    overflow-y: auto;
+}
+
+#listsubject::-webkit-scrollbar {
+    width: 8px;
+}
+
+#listsubject::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 10px;
+}
+
+#listsubject::-webkit-scrollbar-thumb {
+    background: #667eea;
+    border-radius: 10px;
+}
